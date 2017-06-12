@@ -2,4 +2,4 @@ Welcome to the IPT_HM wiki!
 
 
 This Does the HM para magnetic Phase diagram
-![](file:///home/soumen/Dropbox/programing/github/project1/delta_taud.jpg)
+![](https://github.com/Soumeniisc/IPT_HM/blob/master/data/analysis/HM_paramagnetic_phase_diagram.eps)
